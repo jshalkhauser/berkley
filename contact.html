@@ -1,465 +1,266 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Berkley Renovations and Construction</title>
+    <meta name="description" content="Contact Berkley Renovations and Construction in Strongsville, Ohio about your project.">
+    <meta name="theme-color" content="#4a3327">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Nunito:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+      .service-card img,
+      .introduction-image img,
+      .quality-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4/3;
+        object-fit: cover
+      }
 
-    <title>Contact ApexStone Construction | Request a Quote</title>
+      .service-card img {
+        margin-bottom: 1rem
+      }
 
-    <meta
-    name="description"
-    content="Contact ApexStone Construction to discuss a residential, commercial, renovation, civil works or project-management enquiry."
-    >
+      details {
+        border-bottom: 1px solid #ccc;
+        padding: .75rem 0
+      }
 
-    <meta property="og:title" content="Contact ApexStone Construction">
+      summary {
+        cursor: pointer;
+        font-weight: 600
+      }
 
-    <meta
-    property="og:description"
-    content="Tell us about your construction project and request a consultation."
-    >
+      /* Homey theme: delete this block to undo */
+      body {
+        background: #fbf6ee;
+        color: #3b2f28;
+        font-family: 'Nunito', system-ui, sans-serif
+      }
 
-    <meta
-    property="og:image"
-    content="assets/images/projects/residential-villa.webp"
-    >
+      h1,
+      h2,
+      h3,
+      .brand-text strong {
+        font-family: 'Lora', Georgia, serif;
+        letter-spacing: normal
+      }
 
-  <link rel="icon" href="assets/icons/apexstone-favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css">
+      .site-header {
+        background: #fffaf2
+      }
 
-  <script src="js/main.js" defer></script>
-  <script src="js/contact.js" defer></script>
-</head>
+      .topbar,
+      .quality-section,
+      .site-footer {
+        background: #4a3327 !important;
+        color: #fbf6ee
+      }
 
-<body data-page="contact">
+      .topbar a,
+      .quality-section :is(h2, li, p),
+      .site-footer :is(h2, p, a, small, strong) {
+        color: #fbf6ee
+      }
+
+      .call-to-action {
+        background: #f0e2cc !important;
+        color: #3b2f28
+      }
+
+      .call-to-action h2 {
+        color: #3b2f28
+      }
+
+      .hero-overlay {
+        background: linear-gradient(90deg, rgba(55, 35, 22, .85), rgba(55, 35, 22, .35)) !important
+      }
+
+      .eyebrow {
+        text-transform: none;
+        letter-spacing: normal;
+        color: #9a4a28;
+        font-family: 'Lora', Georgia, serif;
+        font-style: italic;
+        font-size: 1.05rem
+      }
+
+      .eyebrow-light {
+        color: #ffd9a8
+      }
+
+      .button {
+        border-radius: 999px
+      }
+
+      .button-primary,
+      .header-button {
+        background: #9a4a28 !important;
+        border-color: #9a4a28 !important;
+        color: #fff !important
+      }
+
+      .brand-mark {
+        background: #9a4a28;
+        color: #fff;
+        border-radius: 50%
+      }
+
+      .service-card {
+        background: #fffdf9;
+        border: 0;
+        border-radius: 18px;
+        box-shadow: 0 6px 20px rgba(74, 51, 39, .12)
+      }
+
+      .service-card img,
+      .introduction-image img,
+      .quality-image img {
+        border-radius: 14px
+      }
+
+      .introduction-image img {
+        border: 8px solid #fff;
+        box-shadow: 0 8px 24px rgba(74, 51, 39, .18)
+      }
+
+      .quotation-form input,
+      .quotation-form textarea {
+        box-sizing: border-box;
+        width: 100%;
+        font: inherit;
+        padding: .7rem;
+        border: 1px solid #cbb9a3;
+        border-radius: 10px;
+        background: #fff;
+        color: #3b2f28
+      }
+
+      .quotation-form .form-field {
+        margin-bottom: 1rem
+      }
+
+      .brand-logo {
+        width: 64px;
+        height: 64px;
+        object-fit: contain;
+        flex-shrink: 0;
+        background: #fff;
+        border-radius: 10px
+      }
+    </style>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body data-page="contact">
     <a class="skip-link" href="#mainContent">Skip to main content</a>
-
-  <div class="topbar">
-    <div class="container topbar-content">
-      <p>Serving Accra, Cape Coast and surrounding regions</p>
-
-      <div class="topbar-contact">
-        <a href="tel:+233000000000">+233 00 000 0000</a>
-        <a href="mailto:info@apexstone.example">
-          info@apexstone.example
-        </a>
+    <div class="topbar">
+      <div class="container topbar-content">
+        <p>Serving Strongsville, OH and surrounding areas</p>
+        <div class="topbar-contact"><a href="tel:+13304865800">330-486-5800</a></div>
       </div>
     </div>
-  </div>
-
-  <header class="site-header" id="siteHeader">
-    <div class="container header-content">
-      <a
-        class="brand"
-        href="index.html"
-        aria-label="ApexStone Construction home"
-      >
-        <span class="brand-mark" aria-hidden="true">AS</span>
-
-        <span class="brand-text">
-          <strong>ApexStone</strong>
-          <small>Construction Ltd.</small>
-        </span>
-      </a>
-
-      <button
-        class="menu-button"
-        id="menuButton"
-        type="button"
-        aria-expanded="false"
-        aria-controls="mainNavigation"
-        aria-label="Open navigation"
-      >
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-      </button>
-
-      <nav
-        class="main-navigation"
-        id="mainNavigation"
-        aria-label="Main navigation"
-      >
-        <ul>
-          <li>
-            <a href="index.html" aria-current="page">Home</a>
-          </li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-
-        <a class="button header-button" href="contact.html">
-          Request a Quote
-        </a>
-      </nav>
-    </div>
-  </header>
-  
+    <header class="site-header" id="siteHeader">
+      <div class="container header-content">
+        <a class="brand" href="index.html" aria-label="Berkley Renovation and Construction home"><img class="brand-logo" src="assets/images/berkley-logo.png" alt=""><span class="brand-text"><strong>Berkley</strong><small>Renovation &amp; Construction</small></span></a>
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mainNavigation" aria-label="Open navigation"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+        <nav class="main-navigation" id="mainNavigation" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+      </div>
+    </header>
     <main id="mainContent">
-        <section class="page-hero" aria-labelledby="pageTitle">
-        <img
-            class="page-hero-image"
-            src="assets/images/projects/residential-villa.webp"
-            alt="Completed modern residential property"
-            width="1200"
-            height="900"
-            fetchpriority="high"
-        >
-
-        <div class="page-hero-overlay"></div>
-
+      <section class="page-hero" aria-labelledby="pageTitle">
+        <img src="https://static.wixstatic.com/media/af10a9_89177f41fb7e4ca19d62044b84cf84b4~mv2.jpeg/v1/fill/w_540,h_720,al_c,q_85/photo.jpeg" alt="Bathroom project by Berkley" width="540" height="720" class="page-hero-image" fetchpriority="high">
+        <div class="page-hero-overlay hero-overlay"></div>
         <div class="container page-hero-content">
-            <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="index.html">Home</a>
-            <span aria-hidden="true">/</span>
-            <span>Contact</span>
-            </nav>
-
-            <p class="eyebrow eyebrow-light">Start a conversation</p>
-            <h1 id="pageTitle">Tell us about your construction project.</h1>
-
-            <p>
-            Share your project requirements and our fictional team will
-            demonstrate how a professional enquiry process could begin.
-            </p>
+          <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <span>Contact</span></nav>
+          <p class="eyebrow eyebrow-light">Start a conversation</p>
+          <h1 id="pageTitle">Tell us about your construction project.</h1>
         </div>
-        </section>
-
-        <section class="section contact-section">
+      </section>
+      <section class="section contact-section">
         <div class="container contact-layout">
-            <div class="contact-information">
+          <div class="contact-information">
             <p class="eyebrow">Contact information</p>
             <h2>Let’s discuss what you want to build.</h2>
-
-            <p class="contact-introduction">
-                Provide a few details about your project and the type of support
-                you need. This form is included for portfolio demonstration.
-            </p>
-
             <div class="contact-details">
-                <div>
-                <span>Email</span>
-                <a href="mailto:projects@apexstone.example">
-                    projects@apexstone.example
-                </a>
-                </div>
-
-                <div>
-                <span>Telephone</span>
-                <a href="tel:+233000000000">+233 00 000 0000</a>
-                </div>
-
-                <div>
-                <span>Office hours</span>
-                <p>Monday–Friday, 8:00 AM–5:00 PM</p>
-                </div>
-
-                <div>
-                <span>Primary office</span>
-                <p>Cape Coast, Central Region, Ghana</p>
-                </div>
+              <div><span>Telephone</span><a href="tel:+13304865800">Chris: 330-486-5800</a></div>
+              <div><span>Address</span>
+                <p>17364 Falling Water Rd, Strongsville, Ohio 44136</p>
+              </div>
+              <div><span>Areas we serve</span>
+                <p>Strongsville, Richfield, Hinckley, Brecksville, North Royalton and Broadview Heights</p>
+              </div>
             </div>
-
-            <div class="response-note">
-                <strong>Expected response time</strong>
-                <p>
-                Enquiries would normally receive an initial response within
-                two working days.
-                </p>
-            </div>
-            </div>
-
-            <div class="quotation-form-wrapper">
+          </div>
+          <!-- <div class="quotation-form-wrapper">
             <p class="form-heading">Request a project consultation</p>
+            <form class="quotation-form" id="quotationForm" action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+              <div class="form-row">
+                <div class="form-field"><label for="firstName">First name</label><input type="text" id="firstName" name="firstName" autocomplete="given-name" required></div>
+                <div class="form-field"><label for="lastName">Last name</label><input type="text" id="lastName" name="lastName" autocomplete="family-name"></div>
+              </div>
+              <div class="form-field"><label for="projectDetails">What are you looking to have done?</label><textarea id="projectDetails" name="projectDetails" rows="5"></textarea></div>
+              <div class="form-field"><label for="address">Address</label><input type="text" id="address" name="address" autocomplete="street-address"></div>
 
-            <form class="quotation-form" id="quotationForm" novalidate>
-                <div class="form-row">
-                <div class="form-field">
-                    <label for="fullName">Full name</label>
-                    <input
-                    type="text"
-                    id="fullName"
-                    name="fullName"
-                    autocomplete="name"
-                    required
-                    >
-                    <small class="field-error" id="fullNameError"></small>
-                </div>
-
-                <div class="form-field">
-                    <label for="email">Email address</label>
-                    <input
-                    type="email"
-                    id="email"
-                    name="email"
-                    autocomplete="email"
-                    required
-                    >
-                    <small class="field-error" id="emailError"></small>
-                </div>
-                </div>
-
-                <div class="form-row">
-                <div class="form-field">
-                    <label for="telephone">Telephone number</label>
-                    <input
-                    type="tel"
-                    id="telephone"
-                    name="telephone"
-                    autocomplete="tel"
-                    required
-                    >
-                    <small class="field-error" id="telephoneError"></small>
-                </div>
-
-                <div class="form-field">
-                    <label for="projectLocation">Project location</label>
-                    <input
-                    type="text"
-                    id="projectLocation"
-                    name="projectLocation"
-                    placeholder="Town, city or region"
-                    required
-                    >
-                    <small class="field-error" id="projectLocationError"></small>
-                </div>
-                </div>
-
-                <div class="form-row">
-                <div class="form-field">
-                    <label for="service">Service required</label>
-                    <select id="service" name="service" required>
-                    <option value="">Select a service</option>
-                    <option value="Residential Construction">
-                        Residential Construction
-                    </option>
-                    <option value="Commercial Construction">
-                        Commercial Construction
-                    </option>
-                    <option value="Renovation and Remodelling">
-                        Renovation and Remodelling
-                    </option>
-                    <option value="Civil Works">Civil Works</option>
-                    <option value="Architectural Planning">
-                        Architectural Planning
-                    </option>
-                    <option value="Project Management">
-                        Project Management
-                    </option>
-                    </select>
-                    <small class="field-error" id="serviceError"></small>
-                </div>
-
-                <div class="form-field">
-                    <label for="timeline">Preferred timeline</label>
-                    <select id="timeline" name="timeline">
-                    <option value="">Select a timeline</option>
-                    <option value="Within 3 months">Within 3 months</option>
-                    <option value="3–6 months">3–6 months</option>
-                    <option value="6–12 months">6–12 months</option>
-                    <option value="More than 12 months">
-                        More than 12 months
-                    </option>
-                    <option value="Not decided">Not decided</option>
-                    </select>
-                </div>
-                </div>
-
-                <div class="form-field">
-                <label for="budget">Estimated budget range</label>
-                <select id="budget" name="budget">
-                    <option value="">Select a budget range</option>
-                    <option value="Below GHS 250,000">Below GHS 250,000</option>
-                    <option value="GHS 250,000–500,000">
-                    GHS 250,000–500,000
-                    </option>
-                    <option value="GHS 500,000–1,000,000">
-                    GHS 500,000–1,000,000
-                    </option>
-                    <option value="Above GHS 1,000,000">
-                    Above GHS 1,000,000
-                    </option>
-                    <option value="To be discussed">To be discussed</option>
-                </select>
-                </div>
-
-                <div class="form-field">
-                <label for="projectDetails">Project details</label>
-                <textarea
-                    id="projectDetails"
-                    name="projectDetails"
-                    rows="7"
-                    placeholder="Describe the project, property type and support you need."
-                    required
-                ></textarea>
-                <small class="field-error" id="projectDetailsError"></small>
-                </div>
-
-                <button class="button button-primary" type="submit">
-                Submit Project Enquiry
-                </button>
-
-                <p class="form-disclaimer">
-                This demonstration form does not transmit or store personal data.
-                </p>
-
-                <div
-                class="form-success"
-                id="formSuccess"
-                role="status"
-                aria-live="polite"
-                hidden
-                >
-                <strong>Enquiry prepared successfully.</strong>
-                <p>
-                    In a live website, these project details would now be sent
-                    securely to the ApexStone team.
-                </p>
-                </div>
+              <div class="form-row">
+                <div class="form-field"><label for="telephone">Phone</label><input type="tel" id="telephone" name="telephone" autocomplete="tel" required></div>
+                <div class="form-field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email"></div>
+              </div>
+              <button class="button button-primary" type="submit">Submit</button>
+              <p id="formNote" role="status"></p>
             </form>
-            </div>
+            <script>
+              document.getElementById('quotationForm').addEventListener('submit', function(e) {
+                if (this.action.includes('YOUR_FORM_ID')) {
+                  e.preventDefault();
+                  document.getElementById('formNote').textContent = 'This form isn’t connected yet. Please call 330-486-5800.';
+                }
+              });
+            </script>
+          </div> -->
         </div>
-        </section>
-
-        <section class="section service-regions">
-        <div class="container">
-            <div class="centered-heading">
-            <p class="eyebrow">Areas represented</p>
-            <h2>Project support across selected regions.</h2>
-            </div>
-
-            <div class="region-grid">
-            <article>
-                <span>01</span>
-                <h3>Central Region</h3>
-                <p>
-                Cape Coast, Elmina, Kasoa and selected surrounding communities.
-                </p>
-            </article>
-
-            <article>
-                <span>02</span>
-                <h3>Greater Accra</h3>
-                <p>
-                Accra and selected residential and commercial development areas.
-                </p>
-            </article>
-
-            <article>
-                <span>03</span>
-                <h3>Other Locations</h3>
-                <p>
-                Additional Ghanaian locations considered according to project scope.
-                </p>
-            </article>
-            </div>
-
-            <p class="demo-note">
-            Locations and company contact details are fictional portfolio content.
-            </p>
-        </div>
-        </section>
-
-        <section class="section enquiry-process">
-        <div class="container">
-            <div class="section-heading">
-            <div>
-                <p class="eyebrow">What happens next</p>
-                <h2>A straightforward enquiry process.</h2>
-            </div>
-
-            <p>
-                A clear first conversation helps establish whether the project,
-                timeline and required services are a suitable match.
-            </p>
-            </div>
-
-            <ol class="enquiry-process-grid">
-            <li>
-                <span>01</span>
-                <h3>Submit Details</h3>
-                <p>Provide the essential information about your proposed project.</p>
-            </li>
-
-            <li>
-                <span>02</span>
-                <h3>Initial Review</h3>
-                <p>The project requirements and requested service are reviewed.</p>
-            </li>
-
-            <li>
-                <span>03</span>
-                <h3>Consultation</h3>
-                <p>A discussion helps clarify the scope, location and next steps.</p>
-            </li>
-
-            <li>
-                <span>04</span>
-                <h3>Project Proposal</h3>
-                <p>A suitable approach and quotation can then be prepared.</p>
-            </li>
-            </ol>
-        </div>
-        </section>
+      </section>
     </main>
-
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-company">
-        <a class="brand footer-brand" href="index.html">
-          <span class="brand-mark" aria-hidden="true">AS</span>
-
-          <span class="brand-text">
-            <strong>ApexStone</strong>
-            <small>Construction Ltd.</small>
-          </span>
-        </a>
-
-        <p>
-          Professional construction services delivered with planning,
-          safety and lasting value.
-        </p>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-company"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/images/berkley-logo.png" alt=""><span class="brand-text"><strong>Berkley</strong><small>Renovation &amp; Construction</small></span></a>
+          <p>Renovation and remodeling solutions that revitalize your space.</p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Company</h2>
+          <ul class="footer-links">
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Services</h2>
+          <ul class="footer-links">
+            <li><a href="index.html#services">Bathrooms and kitchens</a></li>
+            <li><a href="index.html#services">Concrete work</a></li>
+            <li><a href="index.html#services">Fencing</a></li>
+            <li><a href="index.html#services">Custom projects</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Contact</h2>
+          <address class="footer-contact">
+            <p>17364 Falling Water Rd, Strongsville, Ohio 44136</p><a href="tel:+13304865800">330-486-5800</a>
+          </address>
+        </div>
       </div>
-
-      <div>
-        <h2 class="footer-heading">Company</h2>
-        <ul class="footer-links">
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
+      <div class="container footer-bottom">
+        <p>© <span id="currentYear"></span> Berkley Renovations and Construction</p>
       </div>
-
-      <div>
-        <h2 class="footer-heading">Services</h2>
-        <ul class="footer-links">
-          <li><a href="services.html#residential">Residential</a></li>
-          <li><a href="services.html#commercial">Commercial</a></li>
-          <li><a href="services.html#renovation">Renovation</a></li>
-          <li><a href="services.html#management">Management</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h2 class="footer-heading">Contact</h2>
-        <address class="footer-contact">
-          <p>Accra and Cape Coast, Ghana</p>
-          <a href="tel:+233000000000">+233 00 000 0000</a>
-          <a href="mailto:info@apexstone.example">
-            info@apexstone.example
-          </a>
-        </address>
-      </div>
-    </div>
-
-    <div class="container footer-bottom">
-      <p>
-        © <span id="currentYear"></span> ApexStone Construction Ltd.
-      </p>
-
-      <p>Fictional portfolio demonstration project.</p>
-    </div>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>

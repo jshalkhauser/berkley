@@ -1,533 +1,328 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Berkley Renovations and Construction</title>
+    <meta name="description" content="Bathroom and kitchen renovations, concrete work, fencing and custom projects in Strongsville, Ohio and nearby.">
+    <meta name="theme-color" content="#4a3327">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Nunito:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+      .service-card .card-image-link {
+        display: block;
+        position: static;
+        order: 0;
+        margin: 0;
+        padding: 0;
+      }
 
-  <title>ApexStone Construction | Building Ghana’s Future</title>
-  <meta
-    name="description"
-    content="ApexStone Construction provides residential, commercial, renovation and project-management services in Ghana."
-  >
-  <meta name="theme-color" content="#173447">
+      .service-card p a {
+        position: static;
+        display: inline;
+        margin: 0;
+        color: #9a4a28;
+        text-decoration: underline;
+      }
 
-  <meta property="og:title" content="ApexStone Construction">
-  <meta
-    property="og:description"
-    content="Professional construction services delivered with careful planning, safety and quality."
-  >
-  <meta property="og:type" content="website">
-  <meta
-    property="og:image"
-    content="assets/images/hero/home-hero.webp"
-  >
+      .service-card img,
+      .introduction-image img,
+      .quality-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4/3;
+        object-fit: cover
+      }
 
-  <link rel="icon" href="assets/icons/apexstone-favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css">
+      .service-card img {
+        margin-bottom: 1rem
+      }
 
-  <script src="js/main.js" defer></script>
-</head>
+      details {
+        border-bottom: 1px solid #ccc;
+        padding: .75rem 0
+      }
 
-<body data-page="home">
-  <a class="skip-link" href="#mainContent">Skip to main content</a>
+      summary {
+        cursor: pointer;
+        font-weight: 600
+      }
 
-  <div class="topbar">
-    <div class="container topbar-content">
-      <p>Serving Accra, Cape Coast and surrounding regions</p>
+      body {
+        background: #fbf6ee;
+        color: #3b2f28;
+        font-family: 'Nunito', system-ui, sans-serif
+      }
 
-      <div class="topbar-contact">
-        <a href="tel:+233000000000">+233 00 000 0000</a>
-        <a href="mailto:info@apexstone.example">
-          info@apexstone.example
-        </a>
+      h1,
+      h2,
+      h3,
+      .brand-text strong {
+        font-family: 'Lora', Georgia, serif;
+        letter-spacing: normal
+      }
+
+      .site-header {
+        background: #fffaf2
+      }
+
+      .topbar,
+      .quality-section,
+      .site-footer {
+        background: #4a3327 !important;
+        color: #fbf6ee
+      }
+
+      .topbar a,
+      .quality-section :is(h2, li, p),
+      .site-footer :is(h2, p, a, small, strong) {
+        color: #fbf6ee
+      }
+
+      .call-to-action {
+        background: #f0e2cc !important;
+        color: #3b2f28
+      }
+
+      .call-to-action h2 {
+        color: #3b2f28
+      }
+
+      .hero-overlay {
+        background: linear-gradient(90deg, rgba(55, 35, 22, .85), rgba(55, 35, 22, .35)) !important
+      }
+
+      .eyebrow {
+        text-transform: none;
+        letter-spacing: normal;
+        color: #9a4a28;
+        font-family: 'Lora', Georgia, serif;
+        font-style: italic;
+        font-size: 1.05rem
+      }
+
+      .eyebrow-light {
+        color: #ffd9a8
+      }
+
+      .button {
+        border-radius: 999px
+      }
+
+      .button-primary,
+      .header-button {
+        background: #9a4a28 !important;
+        border-color: #9a4a28 !important;
+        color: #fff !important
+      }
+
+      .brand-mark {
+        background: #9a4a28;
+        color: #fff;
+        border-radius: 50%
+      }
+
+      .service-card {
+        background: #fffdf9;
+        border: 0;
+        border-radius: 18px;
+        box-shadow: 0 6px 20px rgba(74, 51, 39, .12)
+      }
+
+      .service-card img,
+      .introduction-image img,
+      .quality-image img {
+        border-radius: 14px
+      }
+
+      .introduction-image img {
+        border: 8px solid #fff;
+        box-shadow: 0 8px 24px rgba(74, 51, 39, .18)
+      }
+
+      .brand-logo {
+        width: 64px;
+        height: 64px;
+        object-fit: contain;
+        flex-shrink: 0;
+        background: #fff;
+        border-radius: 10px
+      }
+    </style>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body data-page="home">
+    <a class="skip-link" href="#mainContent">Skip to main content</a>
+    <div class="topbar">
+      <div class="container topbar-content">
+        <p>Serving Strongsville, OH and surrounding areas</p>
+        <div class="topbar-contact"><a href="tel:+13304865800">330-486-5800</a></div>
       </div>
     </div>
-  </div>
-
-  <header class="site-header" id="siteHeader">
-    <div class="container header-content">
-      <a
-        class="brand"
-        href="index.html"
-        aria-label="ApexStone Construction home"
-      >
-        <span class="brand-mark" aria-hidden="true">AS</span>
-
-        <span class="brand-text">
-          <strong>ApexStone</strong>
-          <small>Construction Ltd.</small>
-        </span>
-      </a>
-
-      <button
-        class="menu-button"
-        id="menuButton"
-        type="button"
-        aria-expanded="false"
-        aria-controls="mainNavigation"
-        aria-label="Open navigation"
-      >
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-      </button>
-
-      <nav
-        class="main-navigation"
-        id="mainNavigation"
-        aria-label="Main navigation"
-      >
-        <ul>
-          <li>
-            <a href="index.html" aria-current="page">Home</a>
-          </li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-
-        <a class="button header-button" href="contact.html">
-          Request a Quote
-        </a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="mainContent">
-    <section class="hero" aria-labelledby="heroTitle">
-      <img
-        class="hero-image"
-        src="assets/images/hero/home-hero.webp"
-        alt="Modern building under construction by a professional team"
-        width="1600"
-        height="900"
-        fetchpriority="high"
-      >
-
-      <div class="hero-overlay"></div>
-
-      <div class="container hero-content">
-        <p class="eyebrow eyebrow-light">
-          Construction you can depend on
-        </p>
-
-        <h1 id="heroTitle">
-          Building Ghana’s Future with Precision
-        </h1>
-
-        <p class="hero-description">
-          Reliable residential, commercial and civil construction
-          delivered with careful planning and professional execution.
-        </p>
-
-        <div class="hero-actions">
-          <a class="button button-primary" href="projects.html">
-            View Our Projects
-          </a>
-
-          <a class="button button-secondary" href="contact.html">
-            Request a Quote
-          </a>
-        </div>
+    <header class="site-header" id="siteHeader">
+      <div class="container header-content">
+        <a class="brand" href="index.html" aria-label="Berkley Renovation and Construction home"><img class="brand-logo" src="assets/images/berkley-logo.png" alt=""><span class="brand-text"><strong>Berkley</strong><small>Renovation &amp; Construction</small></span></a>
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mainNavigation" aria-label="Open navigation"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+        <nav class="main-navigation" id="mainNavigation" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
       </div>
-
-      <a class="scroll-indicator" href="#companyIntroduction">
-        <span>Discover ApexStone</span>
-        <span aria-hidden="true">↓</span>
-      </a>
-    </section>
-
-    <section class="statistics-section" aria-label="Company statistics">
-      <div class="container">
-        <div class="statistics-grid">
-          <div class="statistic">
-            <strong>12+</strong>
-            <span>Years of experience</span>
-          </div>
-
-          <div class="statistic">
-            <strong>85+</strong>
-            <span>Completed projects</span>
-          </div>
-
-          <div class="statistic">
-            <strong>40+</strong>
-            <span>Skilled professionals</span>
-          </div>
-
-          <div class="statistic">
-            <strong>3</strong>
-            <span>Operating regions</span>
+    </header>
+    <main id="mainContent">
+      <section class="hero" aria-labelledby="heroTitle">
+        <img src="https://static.wixstatic.com/media/af10a9_89177f41fb7e4ca19d62044b84cf84b4~mv2.jpeg/v1/fill/w_540,h_720,al_c,q_85/photo.jpeg" alt="Bathroom project by Berkley" width="540" height="720" class="hero-image" fetchpriority="high">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="eyebrow eyebrow-light">Berkley Renovations and Construction</p>
+          <h1 id="heroTitle">Expert Renovations and Remodeling Solutions</h1>
+          <p class="hero-description">Bathrooms, kitchens, concrete work and fencing, tailored to your style and needs from start to finish.</p>
+          <div class="hero-actions"><a class="button button-primary" href="portfolio.html">View Our Portfolio</a>
+            <a class="button button-secondary" href="contact.html">Get in Touch</a>
           </div>
         </div>
-
-        <p class="demo-note">
-          Statistics are fictional and used for portfolio demonstration.
-        </p>
-      </div>
-    </section>
-
-    <section
-      class="section company-introduction"
-      id="companyIntroduction"
-    >
-      <div class="container introduction-grid">
-        <div class="introduction-image">
-          <img
-            src="assets/images/team/site-team.webp"
-            alt="ApexStone construction professionals reviewing a project"
-            width="1200"
-            height="900"
-            loading="lazy"
-            decoding="async"
-          >
-
-          <div class="experience-badge">
-            <strong>12+</strong>
-            <span>Years building with purpose</span>
+      </section>
+      <section class="section services-preview" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Our services</p>
+              <h2>Improving your home, inside and out</h2>
+            </div>
+          </div>
+          <div class="services-grid">
+            <article class="service-card"><img src="https://static.wixstatic.com/media/af10a9_89177f41fb7e4ca19d62044b84cf84b4~mv2.jpeg/v1/fill/w_540,h_720,al_c,q_85/photo.jpeg" alt="Bathroom project" width="540" height="720" loading="lazy">
+              <h3>Bathroom and kitchen renovations</h3>
+              <p>Updates that refresh your bathroom, kitchen and living spaces.</p>
+            </article>
+            <article class="service-card"><img src="https://static.wixstatic.com/media/af10a9_351db4fa96a1466c8a1d03b45c4e8443~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Concrete work" width="540" height="720" loading="lazy">
+              <h3>Concrete work</h3>
+              <p>Durable, good-looking driveways, patios and outdoor areas, from design to installation.</p>
+            </article>
+            <article class="service-card"><img src="https://static.wixstatic.com/media/af10a9_423b78859213476f811b4a02d6385ccc~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Outdoor project" width="540" height="720" loading="lazy">
+              <h3>Fencing</h3>
+              <p>Secure, precise fence installation for privacy, safety or decoration.</p>
+            </article>
+            <article class="service-card"><img src="https://static.wixstatic.com/media/af10a9_1bd609560918438094b58eb318aedbb7~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Stair project" width="540" height="720" loading="lazy">
+              <h3>Custom projects</h3>
+              <p>Features and improvements tailored to your space.</p>
+            </article>
+            <article class="service-card">
+              <div>
+                <a class="card-image-link" href="https://www.pella.com/" target="_blank" rel="noopener">
+                  <img src="https://static.wixstatic.com/media/af10a9_39fea0e307a94f12878c420fee9ae475~mv2.jpg/v1/fill/w_946,h_968,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/20_edited.jpg" alt="Pella windows and doors" width="540" height="720" loading="lazy">
+                </a>
+              </div>
+              <h3>Window Installation</h3>
+              <p>
+                <a href="https://www.pella.com/" target="_blank" rel="noopener">Click here to see Pella PRODUCTS</a><br>
+                Please tell them Berkley Renovations sent you.
+              </p>
+            </article>
           </div>
         </div>
-
-        <div class="section-content">
-          <p class="eyebrow">Who we are</p>
-
-          <h2>Dependable construction from planning to handover.</h2>
-
-          <p>
-            ApexStone Construction is a fictional Ghanaian construction
-            company created to demonstrate a professional multi-page
-            business website.
-          </p>
-
-          <p>
-            We combine careful planning, skilled workmanship and clear
-            communication to deliver practical spaces built for lasting
-            value.
-          </p>
-
-          <a class="text-link" href="about.html">
-            Learn about ApexStone
-            <span aria-hidden="true">→</span>
-          </a>
+      </section>
+      <section class="section company-introduction" id="about">
+        <div class="container introduction-grid">
+          <div class="introduction-image"><img src= "assets/images/chris-sail.jpeg" alt="Room after renovation" width="405" height="296" loading="lazy"></div>
+          <div class="section-content">
+            <p class="eyebrow">About us</p>
+            <h2>Reliable work, made to fit you</h2>
+            <p>At Berkley Renovations and Services, we are dedicated to providing exceptional renovation and remodeling solutions to our clients. With a team of skilled professionals, we aim to deliver reliable and customized services that meet the unique needs of every customer.</p>
+          </div>
         </div>
-      </div>
-    </section>
-
-    <section class="section services-preview">
-      <div class="container">
-        <div class="section-heading">
+      </section>
+      <section class="section quality-section">
+        <div class="container quality-grid">
+          <div class="quality-content">
+            <p class="eyebrow eyebrow-light">Why choose us</p>
+            <h2>Quality you can count on</h2>
+            <ul class="quality-list">
+              <li>Quality craftsmanship</li>
+              <li>Timely completion</li>
+              <li>Client satisfaction</li>
+              <li>Experienced team</li>
+              <li>Competitive pricing</li>
+              <li>Professional excellence</li>
+            </ul>
+          </div>
+          <div class="quality-image"><img src="https://static.wixstatic.com/media/af10a9_c4ed6cc7bee049a8bebe03c3491fd38d~mv2.jpg/v1/fill/w_669,h_414,al_c,q_85/photo.jpg" alt="Berkley renovation project" width="669" height="414" loading="lazy"></div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container">
+          <div class="centered-heading">
+            <p class="eyebrow">Questions and answers</p>
+          </div>
+          <details>
+            <summary>How can I get started?</summary>
+            <p>To begin your renovation journey with us, simply reach out through our contact form with details about your project. We'll be in touch to your vision and kickstart the transformation process.</p>
+          </details>
+          <details>
+            <summary>What size of projects do you take on?</summary>
+            <p>We undertake a diverse range of projects including small-scale renovations to large custom projects, our experienced team is equipped to bring your vision to life.</p>
+          </details>
+          <details>
+            <summary>What areas do you serve?</summary>
+            <p>We proudly offer our renovation and remodeling services in Strongsville, Richfield, Hinckley Brecksville, North Royalton, and Broadview Heights. If you're unsure whether we cover your location, feel free to contact us for more information.</p>
+          </details>
+          <details>
+            <summary>Are you insured?</summary>
+            <p>Rest assured, our services are fully insured to provide protection for both our team and your property. Our comprehensive coverage ensures peace of mind throughout the renovation process.</p>
+          </details>
+          <details>
+            <summary>Do you handle urgent or emergency jobs?</summary>
+            <p>Yes, we are equipped to handle urgent renovation and remodeling needs. Whether it's a time-sensitive project or unexpected adjustments, our team is prepared to assist you promptly.</p>
+          </details>
+        </div>
+      </section>
+      <section class="section call-to-action">
+        <div class="container call-to-action-content">
           <div>
-            <p class="eyebrow">Our services</p>
-            <h2>Complete support for every stage of construction.</h2>
+            <p class="eyebrow">Connect with us</p>
+            <h2>Ready to start your project?</h2>
           </div>
-
-          <p>
-            From early planning to final inspection, our services help
-            clients move from an idea to a completed space.
-          </p>
+          <a class="button button-primary" href="contact.html">Contact Chris for a Quote</a>
         </div>
-
-        <div class="services-grid">
-          <article class="service-card">
-            <span class="card-number">01</span>
-            <h3>Residential Construction</h3>
-            <p>
-              Functional, comfortable homes built around the needs of
-              individuals and families.
-            </p>
-            <a href="services.html#residential">
-              Explore service <span aria-hidden="true">→</span>
-            </a>
-          </article>
-
-          <article class="service-card">
-            <span class="card-number">02</span>
-            <h3>Commercial Construction</h3>
-            <p>
-              Professional spaces designed to support organizations,
-              employees and customers.
-            </p>
-            <a href="services.html#commercial">
-              Explore service <span aria-hidden="true">→</span>
-            </a>
-          </article>
-
-          <article class="service-card">
-            <span class="card-number">03</span>
-            <h3>Renovation and Remodelling</h3>
-            <p>
-              Existing properties improved through thoughtful,
-              practical renovation.
-            </p>
-            <a href="services.html#renovation">
-              Explore service <span aria-hidden="true">→</span>
-            </a>
-          </article>
-
-          <article class="service-card">
-            <span class="card-number">04</span>
-            <h3>Civil Works</h3>
-            <p>
-              Site preparation, drainage and supporting infrastructure
-              for construction projects.
-            </p>
-            <a href="services.html#civil-works">
-              Explore service <span aria-hidden="true">→</span>
-            </a>
-          </article>
-
-          <article class="service-card">
-            <span class="card-number">05</span>
-            <h3>Architectural Planning</h3>
-            <p>
-              Practical design planning that connects client goals with
-              buildable solutions.
-            </p>
-            <a href="services.html#planning">
-              Explore service <span aria-hidden="true">→</span>
-            </a>
-          </article>
-
-          <article class="service-card">
-            <span class="card-number">06</span>
-            <h3>Project Management</h3>
-            <p>
-              Organized supervision, scheduling and communication from
-              beginning to completion.
-            </p>
-            <a href="services.html#management">
-              Explore service <span aria-hidden="true">→</span>
-            </a>
-          </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-company"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/images/berkley-logo.png" alt=""><span class="brand-text"><strong>Berkley</strong><small>Renovation &amp; Construction</small></span></a>
+          <p>Renovation and remodeling solutions that revitalize your space.</p>
         </div>
-
-        <div class="section-action">
-          <a class="button button-dark" href="services.html">
-            View All Services
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section featured-projects">
-      <div class="container">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Selected work</p>
-            <h2>Projects shaped by purpose and careful execution.</h2>
-          </div>
-
-          <a class="text-link" href="projects.html">
-            Explore all projects
-            <span aria-hidden="true">→</span>
-          </a>
-        </div>
-
-        <div class="projects-grid">
-          <article class="project-card">
-            <a href="projects.html">
-              <img
-                src="assets/images/projects/residential-villa.webp"
-                alt="Modern two-storey residential villa"
-                width="1200"
-                height="900"
-                loading="lazy"
-                decoding="async"
-              >
-
-              <div class="project-card-content">
-                <p>Residential</p>
-                <h3>Adisadel Family Residence</h3>
-                <span>Cape Coast, Ghana</span>
-              </div>
-            </a>
-          </article>
-
-          <article class="project-card">
-            <a href="projects.html">
-              <img
-                src="assets/images/projects/commercial-complex.webp"
-                alt="Contemporary commercial office complex"
-                width="1200"
-                height="900"
-                loading="lazy"
-                decoding="async"
-              >
-
-              <div class="project-card-content">
-                <p>Commercial</p>
-                <h3>Meridian Business Complex</h3>
-                <span>Accra, Ghana</span>
-              </div>
-            </a>
-          </article>
-
-          <article class="project-card">
-            <a href="projects.html">
-              <img
-                src="assets/images/projects/coastal-renovation.webp"
-                alt="Renovated coastal property with a modern exterior"
-                width="1200"
-                height="900"
-                loading="lazy"
-                decoding="async"
-              >
-
-              <div class="project-card-content">
-                <p>Renovation</p>
-                <h3>Atlantic View Renovation</h3>
-                <span>Elmina, Ghana</span>
-              </div>
-            </a>
-          </article>
-        </div>
-
-        <p class="demo-note">
-          Project names, locations and details are fictional.
-        </p>
-      </div>
-    </section>
-
-    <section class="section process-section">
-      <div class="container">
-        <div class="centered-heading">
-          <p class="eyebrow">How we work</p>
-          <h2>A clear path from consultation to completion.</h2>
-        </div>
-
-        <ol class="process-grid">
-          <li>
-            <span>01</span>
-            <h3>Consultation</h3>
-            <p>We discuss your goals, requirements and project scope.</p>
-          </li>
-
-          <li>
-            <span>02</span>
-            <h3>Planning</h3>
-            <p>We develop the design, schedule and project approach.</p>
-          </li>
-
-          <li>
-            <span>03</span>
-            <h3>Construction</h3>
-            <p>The approved project is completed with careful supervision.</p>
-          </li>
-
-          <li>
-            <span>04</span>
-            <h3>Handover</h3>
-            <p>We inspect the completed work before final delivery.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="section quality-section">
-      <div class="container quality-grid">
-        <div class="quality-content">
-          <p class="eyebrow eyebrow-light">Built responsibly</p>
-
-          <h2>Safety, quality and communication at every stage.</h2>
-
-          <p>
-            Strong construction depends on more than materials. Our
-            process emphasizes organized sites, professional standards
-            and clear communication with every client.
-          </p>
-
-          <ul class="quality-list">
-            <li>Safety-conscious project practices</li>
-            <li>Carefully selected materials</li>
-            <li>Experienced project supervision</li>
-            <li>Clear progress communication</li>
+        <div>
+          <h2 class="footer-heading">Company</h2>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
-
-        <div class="quality-image">
-          <img
-            src="assets/images/team/site-team.webp"
-            alt="Construction team wearing protective equipment on site"
-            width="1200"
-            height="900"
-            loading="lazy"
-            decoding="async"
-          >
-        </div>
-      </div>
-    </section>
-
-    <section class="section call-to-action">
-      <div class="container call-to-action-content">
         <div>
-          <p class="eyebrow">Start a conversation</p>
-          <h2>Planning your next construction project?</h2>
+          <h2 class="footer-heading">Services</h2>
+          <ul class="footer-links">
+            <li><a href="#services">Bathrooms and kitchens</a></li>
+            <li><a href="#services">Concrete work</a></li>
+            <li><a href="#services">Fencing</a></li>
+            <li><a href="#services">Custom projects</a></li>
+          </ul>
         </div>
-
-        <a class="button button-primary" href="contact.html">
-          Request a Project Quote
-        </a>
+        <div>
+          <h2 class="footer-heading">Contact</h2>
+          <address class="footer-contact">
+            <p>17364 Falling Water Rd, Strongsville, Ohio 44136</p><a href="tel:+13304865800">330-486-5800</a>
+          </address>
+        </div>
       </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-company">
-        <a class="brand footer-brand" href="index.html">
-          <span class="brand-mark" aria-hidden="true">AS</span>
-
-          <span class="brand-text">
-            <strong>ApexStone</strong>
-            <small>Construction Ltd.</small>
-          </span>
-        </a>
-
-        <p>
-          Professional construction services delivered with planning,
-          safety and lasting value.
-        </p>
+      <div class="container footer-bottom">
+        <p>© <span id="currentYear"></span> Berkley Renovations and Construction</p>
       </div>
-
-      <div>
-        <h2 class="footer-heading">Company</h2>
-        <ul class="footer-links">
-          <li><a href="about.html">About</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h2 class="footer-heading">Services</h2>
-        <ul class="footer-links">
-          <li><a href="services.html#residential">Residential</a></li>
-          <li><a href="services.html#commercial">Commercial</a></li>
-          <li><a href="services.html#renovation">Renovation</a></li>
-          <li><a href="services.html#management">Management</a></li>
-        </ul>
-      </div>
-
-      <div>
-        <h2 class="footer-heading">Contact</h2>
-        <address class="footer-contact">
-          <p>Accra and Cape Coast, Ghana</p>
-          <a href="tel:+233000000000">+233 00 000 0000</a>
-          <a href="mailto:info@apexstone.example">
-            info@apexstone.example
-          </a>
-        </address>
-      </div>
-    </div>
-
-    <div class="container footer-bottom">
-      <p>
-        © <span id="currentYear"></span> ApexStone Construction Ltd.
-      </p>
-
-      <p>Fictional portfolio demonstration project.</p>
-    </div>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>

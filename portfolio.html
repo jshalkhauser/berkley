@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Berkley Renovations and Construction</title>
+    <meta name="description" content="Bathroom and kitchen renovations, concrete work, fencing and custom projects in Strongsville, Ohio and nearby.">
+    <meta name="theme-color" content="#4a3327">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,500&family=Nunito:wght@400;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+      .service-card img,
+      .introduction-image img,
+      .quality-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4/3;
+        object-fit: cover
+      }
+
+      .service-card img {
+        margin-bottom: 1rem
+      }
+
+      details {
+        border-bottom: 1px solid #ccc;
+        padding: .75rem 0
+      }
+
+      summary {
+        cursor: pointer;
+        font-weight: 600
+      }
+
+      /* Homey theme: delete this block to undo */
+      body {
+        background: #fbf6ee;
+        color: #3b2f28;
+        font-family: 'Nunito', system-ui, sans-serif
+      }
+
+      h1,
+      h2,
+      h3,
+      .brand-text strong {
+        font-family: 'Lora', Georgia, serif;
+        letter-spacing: normal
+      }
+
+      .site-header {
+        background: #fffaf2
+      }
+
+      .topbar,
+      .quality-section,
+      .site-footer {
+        background: #4a3327 !important;
+        color: #fbf6ee
+      }
+
+      .topbar a,
+      .quality-section :is(h2, li, p),
+      .site-footer :is(h2, p, a, small, strong) {
+        color: #fbf6ee
+      }
+
+      .call-to-action {
+        background: #f0e2cc !important;
+        color: #3b2f28
+      }
+
+      .call-to-action h2 {
+        color: #3b2f28
+      }
+
+      .hero-overlay {
+        background: linear-gradient(90deg, rgba(55, 35, 22, .85), rgba(55, 35, 22, .35)) !important
+      }
+
+      .eyebrow {
+        text-transform: none;
+        letter-spacing: normal;
+        color: #9a4a28;
+        font-family: 'Lora', Georgia, serif;
+        font-style: italic;
+        font-size: 1.05rem
+      }
+
+      .eyebrow-light {
+        color: #ffd9a8
+      }
+
+      .button {
+        border-radius: 999px
+      }
+
+      .button-primary,
+      .header-button {
+        background: #9a4a28 !important;
+        border-color: #9a4a28 !important;
+        color: #fff !important
+      }
+
+      .brand-mark {
+        background: #9a4a28;
+        color: #fff;
+        border-radius: 50%
+      }
+
+      .service-card {
+        background: #fffdf9;
+        border: 0;
+        border-radius: 18px;
+        box-shadow: 0 6px 20px rgba(74, 51, 39, .12)
+      }
+
+      .service-card img,
+      .introduction-image img,
+      .quality-image img {
+        border-radius: 14px
+      }
+
+      .introduction-image img {
+        border: 8px solid #fff;
+        box-shadow: 0 8px 24px rgba(74, 51, 39, .18)
+      }
+
+      .gallery {
+        display: grid;
+        gap: 1.25rem;
+        margin-top: 1.5rem;
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr))
+      }
+
+      .gallery a {
+        display: block
+      }
+
+      .gallery a[hidden] {
+        display: none
+      }
+
+      .gallery img {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 3/4;
+        object-fit: cover;
+        border-radius: 14px
+      }
+
+      .project-filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: .5rem
+      }
+
+      .project-filter {
+        font: inherit;
+        padding: .5rem 1rem;
+        border-radius: 999px;
+        border: 1px solid #9a4a28;
+        background: #fffdf9;
+        color: #3b2f28;
+        cursor: pointer
+      }
+
+      .project-filter.is-active {
+        background: #9a4a28;
+        color: #fff
+      }
+
+      .brand-logo {
+        width: 64px;
+        height: 64px;
+        object-fit: contain;
+        flex-shrink: 0;
+        background: #fff;
+        border-radius: 10px
+      }
+    </style>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body data-page="portfolio">
+    <a class="skip-link" href="#mainContent">Skip to main content</a>
+    <div class="topbar">
+      <div class="container topbar-content">
+        <p>Serving Strongsville, OH and surrounding areas</p>
+        <div class="topbar-contact"><a href="tel:+13304865800">330-486-5800</a></div>
+      </div>
+    </div>
+    <header class="site-header" id="siteHeader">
+      <div class="container header-content">
+        <a class="brand" href="index.html" aria-label="Berkley Renovation and Construction home"><img class="brand-logo" src="assets/images/berkley-logo.png" alt=""><span class="brand-text"><strong>Berkley</strong><small>Renovation &amp; Construction</small></span></a>
+        <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="mainNavigation" aria-label="Open navigation"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+        <nav class="main-navigation" id="mainNavigation" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="portfolio.html" aria-current="page">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+      </div>
+    </header>
+    <main id="mainContent">
+      <section class="section">
+        <div class="container">
+          <h1>Our projects</h1>
+          <div class="project-filters" aria-label="Filter projects">
+            <button class="project-filter is-active" type="button" data-filter="all" aria-pressed="true">All projects</button>
+            <button class="project-filter" type="button" data-filter="living-rooms" aria-pressed="false">Living Rooms</button>
+            <button class="project-filter" type="button" data-filter="kitchens" aria-pressed="false">Kitchens</button>
+            <button class="project-filter" type="button" data-filter="baths" aria-pressed="false">Baths</button>
+            <button class="project-filter" type="button" data-filter="living-spaces" aria-pressed="false">Living Spaces</button>
+            <button class="project-filter" type="button" data-filter="outdoor" aria-pressed="false">Outdoor</button>
+            <button class="project-filter" type="button" data-filter="laundry" aria-pressed="false">Laundry</button>
+          </div>
+          <div class="gallery">
+            <a href="https://static.wixstatic.com/media/af10a9_cb869630640f4a14ae743c7ecd8bda5f~mv2.jpg" target="_blank" rel="noopener" data-category="kitchens living-rooms"><img src="https://static.wixstatic.com/media/af10a9_cb869630640f4a14ae743c7ecd8bda5f~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Living room or kitchen photo 1" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_f29215cbf2604ec3892cf96f3094a509~mv2.jpg" target="_blank" rel="noopener" data-category="kitchens living-rooms"><img src="https://static.wixstatic.com/media/af10a9_f29215cbf2604ec3892cf96f3094a509~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Living room or kitchen photo 2" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_38bcb39f57a34f999ad52aef402a70dd~mv2.jpg" target="_blank" rel="noopener" data-category="kitchens living-rooms"><img src="https://static.wixstatic.com/media/af10a9_38bcb39f57a34f999ad52aef402a70dd~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Living room or kitchen photo 3" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_0ac48358b67b4587a58f6a550e96a172~mv2.jpg" target="_blank" rel="noopener" data-category="kitchens"><img src="https://static.wixstatic.com/media/af10a9_0ac48358b67b4587a58f6a550e96a172~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Kitchen photo 1" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_beb59f3ca42d46e3b6d30ab46895bb3b~mv2.jpg" target="_blank" rel="noopener" data-category="kitchens"><img src="https://static.wixstatic.com/media/af10a9_beb59f3ca42d46e3b6d30ab46895bb3b~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Kitchen photo 2" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_df0be1f4c9a543da952d4a20f14fe42a~mv2.jpg" target="_blank" rel="noopener" data-category="kitchens"><img src="https://static.wixstatic.com/media/af10a9_df0be1f4c9a543da952d4a20f14fe42a~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Kitchen photo 3" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_89177f41fb7e4ca19d62044b84cf84b4~mv2.jpeg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_89177f41fb7e4ca19d62044b84cf84b4~mv2.jpeg/v1/fill/w_540,h_720,al_c,q_85/photo.jpeg" alt="Bathroom photo 1" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_0e117851926d4f64b38ff62aaa181734~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_0e117851926d4f64b38ff62aaa181734~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 2" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_341762671ac8420e965bf071abfeb306~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_341762671ac8420e965bf071abfeb306~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 3" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_2dea0de6551c47a680c8ddfedaa81d60~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_2dea0de6551c47a680c8ddfedaa81d60~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 4" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_2d22f5ea78504b8f9900afcfa4599f0f~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_2d22f5ea78504b8f9900afcfa4599f0f~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 5" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_7d83540fc46b4f2f93240457f5cc8569~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_7d83540fc46b4f2f93240457f5cc8569~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 6" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_87c44e95521342268eb7c03042a8cfb0~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_87c44e95521342268eb7c03042a8cfb0~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 7" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_4c430d72abe247f5ace1327c49a53e8a~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_4c430d72abe247f5ace1327c49a53e8a~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 8" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_f60c346d9ebe46f2974dd458197117c0~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_f60c346d9ebe46f2974dd458197117c0~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 9" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_dc9a6dffe934473da503edcb6ec04ab4~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_dc9a6dffe934473da503edcb6ec04ab4~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 10" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_2709e6355695447d9c4e1149aa3000f5~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_2709e6355695447d9c4e1149aa3000f5~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 11" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_48ac652c1a7b4569aeab6bdae341fb1e~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_48ac652c1a7b4569aeab6bdae341fb1e~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 12" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_88fb81d1ff0547e295783d7171e1cd51~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_88fb81d1ff0547e295783d7171e1cd51~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 13" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_e27d51e1273541669c0d425a350c417f~mv2.jpg" target="_blank" rel="noopener" data-category="baths"><img src="https://static.wixstatic.com/media/af10a9_e27d51e1273541669c0d425a350c417f~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Bathroom photo 14" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_aea32cccfd0a479d86c55b51980c18d9~mv2.jpg" target="_blank" rel="noopener" data-category="living-spaces"><img src="https://static.wixstatic.com/media/af10a9_aea32cccfd0a479d86c55b51980c18d9~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Living space photo 1" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_16bbd2e8babc43a389442c364ff9c360~mv2.jpg" target="_blank" rel="noopener" data-category="living-spaces"><img src="https://static.wixstatic.com/media/af10a9_16bbd2e8babc43a389442c364ff9c360~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Living space photo 2" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_8870da856c7f444c9ee793d3ad7d82cd~mv2.jpeg" target="_blank" rel="noopener" data-category="living-spaces"><img src="https://static.wixstatic.com/media/af10a9_8870da856c7f444c9ee793d3ad7d82cd~mv2.jpeg/v1/fill/w_540,h_720,al_c,q_85/photo.jpeg" alt="Living space photo 3" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_f0f4229f470b4a4fa19990394acf97ba~mv2.jpeg" target="_blank" rel="noopener" data-category="living-spaces"><img src="https://static.wixstatic.com/media/af10a9_f0f4229f470b4a4fa19990394acf97ba~mv2.jpeg/v1/fill/w_540,h_720,al_c,q_85/photo.jpeg" alt="Living space photo 4" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_26c973d1ec51439799602d9c4f372b24~mv2.jpg" target="_blank" rel="noopener" data-category="living-spaces"><img src="https://static.wixstatic.com/media/af10a9_26c973d1ec51439799602d9c4f372b24~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Living space photo 5" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_1bd609560918438094b58eb318aedbb7~mv2.jpg" target="_blank" rel="noopener" data-category="living-spaces"><img src="https://static.wixstatic.com/media/af10a9_1bd609560918438094b58eb318aedbb7~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Living space photo 6" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_044aef31f573458989b5883bbf7af608~mv2.jpg" target="_blank" rel="noopener" data-category="living-spaces"><img src="https://static.wixstatic.com/media/af10a9_044aef31f573458989b5883bbf7af608~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Living space photo 7" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_af73aa82a1564e988252a52a07195aaa~mv2.jpg" target="_blank" rel="noopener" data-category="outdoor"><img src="https://static.wixstatic.com/media/af10a9_af73aa82a1564e988252a52a07195aaa~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Outdoor project photo 1" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_423b78859213476f811b4a02d6385ccc~mv2.jpg" target="_blank" rel="noopener" data-category="outdoor"><img src="https://static.wixstatic.com/media/af10a9_423b78859213476f811b4a02d6385ccc~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Outdoor project photo 2" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_b6dd5c4fc4164b2cb8cc3691aae63551~mv2.png" target="_blank" rel="noopener" data-category="outdoor"><img src="https://static.wixstatic.com/media/af10a9_b6dd5c4fc4164b2cb8cc3691aae63551~mv2.png/v1/fill/w_540,h_720,al_c,q_85/photo.png" alt="Outdoor project photo 3" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_351db4fa96a1466c8a1d03b45c4e8443~mv2.jpg" target="_blank" rel="noopener" data-category="outdoor"><img src="https://static.wixstatic.com/media/af10a9_351db4fa96a1466c8a1d03b45c4e8443~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Outdoor project photo 4" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_b23f5538e2df4570a893b6ed01312b1b~mv2.jpg" target="_blank" rel="noopener" data-category="outdoor"><img src="https://static.wixstatic.com/media/af10a9_b23f5538e2df4570a893b6ed01312b1b~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Outdoor project photo 5" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_c56ad67f935c44abace54b4598257d61~mv2.jpg" target="_blank" rel="noopener" data-category="outdoor"><img src="https://static.wixstatic.com/media/af10a9_c56ad67f935c44abace54b4598257d61~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Outdoor project photo 6" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_1f3f3d0dbea1499f9266fd8a98e61175~mv2.jpg" target="_blank" rel="noopener" data-category="outdoor"><img src="https://static.wixstatic.com/media/af10a9_1f3f3d0dbea1499f9266fd8a98e61175~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Outdoor project photo 7" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_b1382d75ed9442d4a5984ed4343e2441~mv2.jpg" target="_blank" rel="noopener" data-category="outdoor"><img src="https://static.wixstatic.com/media/af10a9_b1382d75ed9442d4a5984ed4343e2441~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Outdoor project photo 8" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_791650e7fa5c49eab36b07777ceee259~mv2.jpg" target="_blank" rel="noopener" data-category="laundry"><img src="https://static.wixstatic.com/media/af10a9_791650e7fa5c49eab36b07777ceee259~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Laundry area photo 1" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_c95af36c710c48f7af0b136422e9452d~mv2.jpg" target="_blank" rel="noopener" data-category="laundry"><img src="https://static.wixstatic.com/media/af10a9_c95af36c710c48f7af0b136422e9452d~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Laundry area photo 2" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_cf8e29289b9947d692929f2232b7f1ae~mv2.jpg" target="_blank" rel="noopener" data-category="laundry"><img src="https://static.wixstatic.com/media/af10a9_cf8e29289b9947d692929f2232b7f1ae~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Laundry area photo 3" width="540" height="720" loading="lazy"></a>
+            <a href="https://static.wixstatic.com/media/af10a9_52ea5281f19e4585a33a058f2d5bfc9c~mv2.jpg" target="_blank" rel="noopener" data-category="laundry"><img src="https://static.wixstatic.com/media/af10a9_52ea5281f19e4585a33a058f2d5bfc9c~mv2.jpg/v1/fill/w_540,h_720,al_c,q_85/photo.jpg" alt="Laundry area photo 4" width="540" height="720" loading="lazy"></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script>
+      const buttons = document.querySelectorAll('.project-filter');
+      buttons.forEach(b => b.addEventListener('click', () => {
+        buttons.forEach(x => {
+          x.classList.toggle('is-active', x === b);
+          x.setAttribute('aria-pressed', x === b);
+        });
+        document.querySelectorAll('.gallery a').forEach(c => c.hidden = b.dataset.filter !== 'all' && !c.dataset.category.split(' ').includes(b.dataset.filter));
+      }));
+    </script>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-company"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/images/berkley-logo.png" alt=""><span class="brand-text"><strong>Berkley</strong><small>Renovation &amp; Construction</small></span></a>
+          <p>Renovation and remodeling solutions that revitalize your space.</p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Company</h2>
+          <ul class="footer-links">
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Services</h2>
+          <ul class="footer-links">
+            <li><a href="index.html#services">Bathrooms and kitchens</a></li>
+            <li><a href="index.html#services">Concrete work</a></li>
+            <li><a href="index.html#services">Fencing</a></li>
+            <li><a href="index.html#services">Custom projects</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Contact</h2>
+          <address class="footer-contact">
+            <p>17364 Falling Water Rd, Strongsville, Ohio 44136</p><a href="tel:+13304865800">330-486-5800</a>
+          </address>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="currentYear"></span> Berkley Renovations and Construction</p>
+      </div>
+    </footer>
+  </body>
+</html>
